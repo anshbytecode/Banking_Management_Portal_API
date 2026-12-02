@@ -33,6 +33,7 @@
 @REM
 
 @REM Optional ENV vars
+
 @REM M2_HOME - location of maven2's installed home dir
 @REM MAVEN_BATCH_ECHO - set to 'on' to enable the echoing of the batch commands
 @REM MAVEN_BATCH_PAUSE - set to 'on' to wait for a keystroke before ending
@@ -51,6 +52,7 @@
 @REM set title of command window
 
 title %0
+
 @REM enable echoing by setting MAVEN_BATCH_ECHO to 'on'
 @if "%MAVEN_BATCH_ECHO%" == "on"  echo %MAVEN_BATCH_ECHO%
 
@@ -70,6 +72,7 @@ if exist "%USERPROFILE%\mavenrc_pre.cmd" call "%USERPROFILE%\mavenrc_pre.cmd" %*
 @setlocal
 
 set ERROR_CODE=0
+
 
 @REM To isolate internal variables from possible post scripts, we use another setlocal
 @setlocal
